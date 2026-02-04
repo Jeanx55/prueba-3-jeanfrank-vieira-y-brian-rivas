@@ -1,0 +1,25 @@
+{
+    "productos": [
+        {
+            "id": "1",
+            "name": "camisa blanca",
+            "precio": "19,99"
+        },
+        {
+            "id": "2",
+            "name": "sudadera negra",
+            "precio": "34,99"
+        },
+        {
+            "id": "3",
+            "name": "vestido casual",
+            "precio": "29,99"
+        },
+        {
+            "id": "4",
+            "name": "Gorra Unisex",
+            "precio": "14,99"
+        }
+        
+    ]
+}

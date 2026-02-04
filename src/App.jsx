@@ -1,13 +1,25 @@
 import { useState } from 'react'
+import Header from './component/Header'
+import Opcions from './component/opcions'
+import Footer from './component/Footer'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <div>
+      <section>
         
-      </div>
+        <Header />
+
+      </section>
+      <section>
+        <Opcions />
+        <Footer />
+
+
+      </section>
+
     </>
   )
 }
